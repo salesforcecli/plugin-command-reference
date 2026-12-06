@@ -1,3 +1,9 @@
+## [3.1.164](https://github.com/salesforcecli/plugin-command-reference/compare/3.1.163...3.1.164) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump cross-spawn from 7.0.6 to 7.1.2 ([38aab7d](https://github.com/salesforcecli/plugin-command-reference/commit/38aab7d79e7c9d8c00c03bb36f81797ac25b7d38))
+
 ## [3.1.163](https://github.com/salesforcecli/plugin-command-reference/compare/3.1.162...3.1.163) (2026-11-29)
 
 ### Bug Fixes
