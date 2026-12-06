@@ -1,3 +1,9 @@
+## [3.1.166](https://github.com/salesforcecli/plugin-command-reference/compare/3.1.165...3.1.166) (2026-12-06)
+
+### Bug Fixes
+
+- **deps:** bump ws from 8.21.0 to 8.23.1 ([7f6d803](https://github.com/salesforcecli/plugin-command-reference/commit/7f6d8036e26b35947ad6cffb38f09aa27217b466))
+
 ## [3.1.165](https://github.com/salesforcecli/plugin-command-reference/compare/3.1.164...3.1.165) (2026-12-06)
 
 ### Bug Fixes
