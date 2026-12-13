@@ -1261,7 +1261,7 @@
     "@nodelib/fs.scandir" "2.1.5"
     fastq "^1.6.0"
 
-"@oclif/core@^5.0.0", "@oclif/core@^5.1.12", "@oclif/core@^5.1.17", "@oclif/core@^5.1.8":
+"@oclif/core@^5.0.0", "@oclif/core@^5.1.15", "@oclif/core@^5.1.17", "@oclif/core@^5.1.8":
   version "5.1.17"
   resolved "https://registry.yarnpkg.com/@oclif/core/-/core-5.1.17.tgz#0adf294475ac7587d6ee26cd42215771abb731f4"
   integrity sha512-1uljF/F9RWNe1ZM+KKTUzIGmLmfhrfMFw39ZV6OFKKGRIil9HavTlbknhyOw63lGWxdwgEnlcVJlJqF/g9CJ0Q==
@@ -1285,12 +1285,12 @@
     wrap-ansi "^7.0.0"
     wsl-utils "^0.4.0"
 
-"@oclif/plugin-help@^7.0.0", "@oclif/plugin-help@^7.0.10":
-  version "7.0.10"
-  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.10.tgz#a346cb3281e00fc5fe1d0c0c7172b37b441d0dad"
-  integrity sha512-MinKzVlVMkggwECYLxZ4ppl/Yb8lm1Ge1In7FU/yuA1LyEXrE3pT1d2LT+3nZfhklo25qO4hczJykEMM4C5/Vw==
+"@oclif/plugin-help@^7.0.0", "@oclif/plugin-help@^7.0.12":
+  version "7.0.12"
+  resolved "https://registry.yarnpkg.com/@oclif/plugin-help/-/plugin-help-7.0.12.tgz#ac91234b6cfced49a4b8b3e46991f6db9631f37a"
+  integrity sha512-7yCVyj58hBbqiZWXnUBu3PoIKTSZc7rD7941+nqxZiRnrbPcb1hWaTZ/KjtlH6cFhp5SxUtoWjC/AmU3gIBCBg==
   dependencies:
-    "@oclif/core" "^5.1.12"
+    "@oclif/core" "^5.1.15"
 
 "@oclif/plugin-not-found@^4.0.0":
   version "4.0.0"
