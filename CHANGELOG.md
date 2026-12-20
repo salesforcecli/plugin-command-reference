@@ -1,3 +1,9 @@
+## [3.1.173](https://github.com/salesforcecli/plugin-command-reference/compare/3.1.172...3.1.173) (2026-12-20)
+
+### Bug Fixes
+
+- **deps:** bump @oclif/core from 5.1.17 to 5.1.18 ([e708ecc](https://github.com/salesforcecli/plugin-command-reference/commit/e708eccf16134af955645216fdbf863a55ed14e9))
+
 ## [3.1.172](https://github.com/salesforcecli/plugin-command-reference/compare/3.1.171...3.1.172) (2026-12-20)
 
 ### Bug Fixes
